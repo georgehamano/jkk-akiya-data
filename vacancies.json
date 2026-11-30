@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:17:46+09:00",
+  "updated_at": "2026-11-30T10:22:49+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -150,9 +150,10 @@
     },
     {
       "name": "町田木曽",
-      "total": 3,
+      "total": 5,
       "rooms": {
         "２Ｋ": 2,
+        "２ＤＫ": 2,
         "３Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
@@ -170,7 +171,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "35400",
+          "rent": "35800",
           "fee": "1700"
         },
         "２ＤＫＳ": {
@@ -322,8 +323,9 @@
     },
     {
       "name": "久留米西",
-      "total": 3,
+      "total": 4,
       "rooms": {
+        "３Ｋ": 1,
         "２ＤＫＳ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
@@ -346,7 +348,7 @@
         },
         "３Ｋ": {
           "area": "39.9",
-          "rent": "39100",
+          "rent": "37700",
           "fee": "2000"
         }
       },
