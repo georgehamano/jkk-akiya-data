@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:12:51+09:00",
+  "updated_at": "2026-11-30T20:17:46+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -329,9 +329,8 @@
     },
     {
       "name": "平尾",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "１ＤＫ": 1,
         "２ＤＫ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/5580010000.jpg",
