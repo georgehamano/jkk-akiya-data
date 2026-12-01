@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-01T10:07:41+09:00",
+  "updated_at": "2026-12-01T10:12:56+09:00",
   "properties": [
     {
       "name": "辰巳あけぼの",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "２ＬＤＫ": 2
+        "２ＬＤＫ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880210/0880210002.jpg",
       "location": "江東区",
       "room_details": {
         "２ＬＤＫ": {
           "area": "59.92",
-          "rent": "109500～110500",
+          "rent": "110500",
           "fee": "2500"
         }
       },
@@ -283,9 +283,8 @@
     },
     {
       "name": "久留米西",
-      "total": 3,
+      "total": 2,
       "rooms": {
-        "３Ｋ": 1,
         "２ＤＫＳ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
