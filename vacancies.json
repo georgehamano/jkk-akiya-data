@@ -1,71 +1,6 @@
 {
-  "updated_at": "2026-12-02T11:09:09+09:00",
+  "updated_at": "2026-12-02T11:14:11+09:00",
   "properties": [
-    {
-      "name": "南砂",
-      "total": 1,
-      "rooms": {
-        "２ＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
-      "location": "江東区",
-      "room_details": {
-        "２ＤＫ": {
-          "area": "48.37",
-          "rent": "83600",
-          "fee": "2650"
-        },
-        "１ＬＤＫ": {
-          "area": "42.06",
-          "rent": "93700",
-          "fee": "2650"
-        }
-      },
-      "transport": "東京メトロ東西線東陽町駅徒歩4～10分",
-      "built": "1975/03/10 他",
-      "floors": "地上１４階建",
-      "total_units": "2778",
-      "term": "10年間",
-      "notes": "※給湯は浴室のみです。(リニューアル住戸のみ給湯は3ヶ所です。) ※キッチンには小型湯沸器を設置可能ですが、設置する場合はお客様の負担となります。 ※敷地内に保育園、幼稚園、児童館、高齢者在宅サービスセンター、医療施設、金融機関、店舗等があります。 ※コインパーキングがあります。※持ち込みができる家具等の大きさに制限があります。※敷地内が江東区の広 域避難場所に指定されています。※CATVがご利用いただけません。※共用部に防犯カメラが設置されております",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/A1071-V3-2DK.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム大井町",
-      "total": 1,
-      "rooms": {
-        "２Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
-      "location": "品川区",
-      "room_details": {
-        "２Ｋ": {
-          "area": "43.7",
-          "rent": "118100",
-          "fee": "4000"
-        }
-      },
-      "transport": "東急大井町線下神明駅徒歩2分 東急大井町線大井町駅徒歩10分 ＪＲ京浜東北線大井町駅徒歩10分 東京臨海高速鉄道りんかい線大井町駅徒歩10分 ＪＲ横須賀線西大井駅徒歩14分",
-      "built": "2005/09/28",
-      "floors": "地上７階建",
-      "total_units": "79",
-      "term": "25年間",
-      "notes": "※当住宅の北側に学校があります。 ※北側に東急大井町線の高架があり、電車による騒音が予想されます。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/L8181-C2-2K.gif"
-      ]
-    },
     {
       "name": "カーメスト用賀馬事公苑",
       "total": 8,
@@ -120,9 +55,9 @@
     },
     {
       "name": "西台",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "３ＤＫ": 2
+        "３ＤＫ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/1980150005.jpg",
       "location": "板橋区",
@@ -146,71 +81,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/A1011-H-3DK.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム加賀",
-      "total": 1,
-      "rooms": {
-        "１ＬＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/1980350001.jpg",
-      "location": "板橋区",
-      "room_details": {
-        "１ＤＫ": {
-          "area": "37.51",
-          "rent": "100500",
-          "fee": "4900"
-        },
-        "１ＬＤＫ": {
-          "area": "43.2",
-          "rent": "121500",
-          "fee": "4900"
-        }
-      },
-      "transport": "ＪＲ埼京線十条駅徒歩8分 都営地下鉄三田線板橋区役所前駅徒歩15分",
-      "built": "2015/08/31",
-      "floors": "地上８階建",
-      "total_units": "78",
-      "term": "25年間",
-      "notes": "※敷地東側に隣接して学校があります。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/1980350001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/198035000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/198035000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/198035000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/198035000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980350/L8702-A1-1DK.gif"
-      ]
-    },
-    {
-      "name": "興野町",
-      "total": 1,
-      "rooms": {
-        "２Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/2180040000.jpg",
-      "location": "足立区",
-      "room_details": {
-        "２Ｋ": {
-          "area": "27.32",
-          "rent": "38300",
-          "fee": "1800"
-        }
-      },
-      "transport": "新交通システム日暮里・舎人ライナー江北駅徒歩11～14分 東武大師線大師前駅徒歩13～14分 東武大師線大師前駅バス13分興野公団住宅徒歩4～6分 東京メトロ千代田線北千住駅バス23分興野公団住宅徒歩4～6分 東京メトロ日比谷線北千住駅バス23分興野公団住宅徒歩4～6分\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t 他",
-      "built": "1956/10/03",
-      "floors": "地上４階建",
-      "total_units": "761",
-      "term": "10年間",
-      "notes": "※給湯は２ヶ所です。 ※共用階段の清掃は各階段で交代制です。 ※当住宅はカーメスト興野町のフロントスタッフが管理しております。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/2180040000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/218004020a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/218004020b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/218004020c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/218004020d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180040/H0563-CR3-2K.gif"
       ]
     },
     {
