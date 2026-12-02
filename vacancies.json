@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-02T10:32:58+09:00",
+  "updated_at": "2026-12-02T10:38:23+09:00",
   "properties": [
+    {
+      "name": "烏山北",
+      "total": 1,
+      "rooms": {
+        "２Ｋ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
+      "location": "世田谷区",
+      "room_details": {
+        "２Ｋ": {
+          "area": "32.85",
+          "rent": "51300",
+          "fee": "2700"
+        },
+        "３Ｋ": {
+          "area": "39.96",
+          "rent": "76400",
+          "fee": "2700"
+        }
+      },
+      "transport": "京王京王線千歳烏山駅徒歩13～20分 京王井の頭線富士見ヶ丘駅徒歩14～18分 京王井の頭線久我山駅徒歩14～22分",
+      "built": "1966/02/05 他",
+      "floors": "地上５階建",
+      "total_units": "365",
+      "term": "2031/11/30",
+      "notes": "※高速道路に面した住戸は日照の影響と騒音が予想されます。 ※保育園・店舗等があります。 ※給湯はリフレッシュ住戸（１２、１３、１４号棟の一部）のみ３ヶ所です。（他は２ヶ所です）",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/L0791-C-2K.gif"
+      ]
+    },
     {
       "name": "カーメスト用賀馬事公苑",
       "total": 8,
@@ -86,6 +121,56 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180060/318006000c[1].jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180060/318006000d[1].jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180060/A1121-BW-2DK.gif"
+      ]
+    },
+    {
+      "name": "多摩川",
+      "total": 1,
+      "rooms": {
+        "２ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/3880030107.jpg",
+      "location": "調布市",
+      "room_details": {
+        "３Ｋ": {
+          "area": "44.52",
+          "rent": "61300",
+          "fee": "2500"
+        },
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "47500",
+          "fee": "2000"
+        },
+        "２Ｋ": {
+          "area": "27.44",
+          "rent": "39100",
+          "fee": "2000"
+        },
+        "３ＤＫ": {
+          "area": "43.06",
+          "rent": "59100",
+          "fee": "2500"
+        },
+        "２ＬＤＫ": {
+          "area": "44.52",
+          "rent": "72300",
+          "fee": "2500"
+        }
+      },
+      "transport": "京王京王線国領駅徒歩15～19分調布市 小田急小田原線狛江駅徒歩25～27分調布市 小田急小田原線狛江駅バス11分シティテラス多摩川徒歩3～7分調布市 京王京王線調布駅バス19分シティテラス多摩川徒歩2～6分調布市 京王京王線国領駅徒歩17～21分狛江市\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t 他",
+      "built": "1966/08/01",
+      "floors": "地上５階建",
+      "total_units": "1827",
+      "term": "7年間",
+      "notes": "※給湯はリフレッシュ住戸のみ３ヶ所です。（他は２ヶ所です） ※敷地内に幼稚園、医療施設、金融機関、交番、店舗等があります。 ※コインパーキングがあります。※カーシェアリングを設置しています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/3880030107.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/388003010a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/388003010b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/388003010c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/388003010d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/L0811-E-2K.gif"
       ]
     },
     {
@@ -221,9 +306,9 @@
     },
     {
       "name": "町田木曽",
-      "total": 14,
+      "total": 15,
       "rooms": {
-        "３Ｋ": 6,
+        "３Ｋ": 7,
         "２Ｋ": 3,
         "２ＤＫ": 5
       },
@@ -317,6 +402,46 @@
       ]
     },
     {
+      "name": "大和上北台",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/5080060000.jpg",
+      "location": "東大和市",
+      "room_details": {
+        "３Ｋ": {
+          "area": "38.48",
+          "rent": "43900",
+          "fee": "1900"
+        },
+        "２ＤＫ": {
+          "area": "37.64",
+          "rent": "44400",
+          "fee": "1900"
+        },
+        "２ＤＫＳ": {
+          "area": "51.75",
+          "rent": "57400",
+          "fee": "1900"
+        }
+      },
+      "transport": "多摩都市モノレール多摩都市モノレール上北台駅徒歩6～9分 西武拝島線玉川上水駅バス20分店舗前徒歩4～5分",
+      "built": "1972/03/31",
+      "floors": "地上５階建",
+      "total_units": "833",
+      "term": "5年間",
+      "notes": "※給湯は２ヶ所です。※敷地内に保育園があります。 ※当住宅のフロントスタッフはコーシャハイム上北台の管理も行っております。 ※コインパーキングがあります。 ※カーシェアリングを設置しています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/5080060000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/508006000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/508006000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/508006000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/508006000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/A0921-BS-2DK.gif"
+      ]
+    },
+    {
       "name": "久留米西",
       "total": 1,
       "rooms": {
@@ -359,6 +484,41 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/528002000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/528002000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/A0862-B-2DK.gif"
+      ]
+    },
+    {
+      "name": "落合",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/5480070001.jpg",
+      "location": "多摩市",
+      "room_details": {
+        "３ＤＫ": {
+          "area": "52.59",
+          "rent": "56300",
+          "fee": "3000"
+        },
+        "２ＤＫ": {
+          "area": "44.74",
+          "rent": "54000",
+          "fee": "3600"
+        }
+      },
+      "transport": "京王相模原線京王多摩センター駅徒歩15～28分 小田急多摩線小田急多摩センター駅徒歩15～28分 多摩都市モノレール多摩都市モノレール多摩センター駅徒歩15～28分 京王相模原線京王多摩センター駅バス5分落合三丁目徒歩3～14分 小田急多摩線小田急多摩センター駅バス5分落合三丁目徒歩3～14分\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t 他",
+      "built": "1975/12/27",
+      "floors": "地上５・１１階建",
+      "total_units": "1062",
+      "term": "5年間",
+      "notes": "※11階建はエレベーターがあります。※給湯は２ヶ所です。※一部住戸はシャワールームタイプです。 ※敷地内に保育園、地域安全センター、郵便局、医療施設、店舗等があります。 ※当住宅のフロントスタッフは落合三丁目住宅の管理も行っております。 ※コインパーキングがあります。※カーシェアリングを設置しています。 ※サイクルシェアポートがあります。（予告なく廃止となる場合があります。）",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/5480070001.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/A1112-NS-3DK.gif"
       ]
     },
     {
