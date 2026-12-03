@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:52:53+09:00",
+  "updated_at": "2026-12-03T11:58:40+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -119,6 +119,46 @@
       ]
     },
     {
+      "name": "霞台",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/3580010000.jpg",
+      "location": "青梅市",
+      "room_details": {
+        "３Ｋ": {
+          "area": "39.9",
+          "rent": "41900",
+          "fee": "1800"
+        },
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "32000",
+          "fee": "1800"
+        },
+        "２ＤＫＳ": {
+          "area": "51.74",
+          "rent": "49600",
+          "fee": "1800"
+        }
+      },
+      "transport": "ＪＲ青梅線河辺駅徒歩5～10分１～１２号棟 ＪＲ青梅線河辺駅徒歩9～13分１３～２３号棟",
+      "built": "1971/05/10",
+      "floors": "地上５階建",
+      "total_units": "1010",
+      "term": "5年間",
+      "notes": "※給湯はリフレッシュ住戸のみ３ヶ所です。（他は２ヶ所です）　※コインパーキングがあります。 ※霞台第一（1～１２号棟）は徒歩５～１０分、霞台第二（１３～２３号棟）は徒歩９～１３分となります。 ※霞台第一（１～１２号棟）カーシェアリングを設置しています。 ※霞台第一（１～１２号棟）敷地内に店舗等があります。　※霞台第一の 駐車場は改修工事をしています。（令和9年3月完了予定）工事期間中は一部区画の新規募集を停止しています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/3580010000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/358001000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/358001000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/358001000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/358001000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/A0891-B-2DK.gif"
+      ]
+    },
+    {
       "name": "多摩川",
       "total": 1,
       "rooms": {
@@ -210,10 +250,10 @@
     },
     {
       "name": "境川",
-      "total": 6,
+      "total": 7,
       "rooms": {
         "２Ｋ": 3,
-        "２ＤＫ": 3
+        "２ＤＫ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/3980140001.jpg",
       "location": "町田市",
@@ -256,11 +296,11 @@
     },
     {
       "name": "町田木曽",
-      "total": 13,
+      "total": 16,
       "rooms": {
-        "３Ｋ": 6,
-        "２Ｋ": 3,
-        "２ＤＫ": 4
+        "３Ｋ": 7,
+        "２Ｋ": 4,
+        "２ＤＫ": 5
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
       "location": "町田市",
@@ -271,8 +311,8 @@
           "fee": "1700"
         },
         "２Ｋ": {
-          "area": "32.85",
-          "rent": "33500",
+          "area": "32.31",
+          "rent": "33800",
           "fee": "1700"
         },
         "２ＤＫ": {
@@ -308,9 +348,9 @@
     },
     {
       "name": "小金井貫井",
-      "total": 1,
+      "total": 2,
       "rooms": {
-        "２Ｋ": 1
+        "２Ｋ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020002.jpg",
       "location": "小金井市",
@@ -339,6 +379,35 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020006.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020007.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/A0732-C-2K.gif"
+      ]
+    },
+    {
+      "name": "トミンハイム恩多町",
+      "total": 1,
+      "rooms": {
+        "２ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/4380150001.jpg",
+      "location": "東村山市",
+      "room_details": {
+        "２ＬＤＫ": {
+          "area": "63.33",
+          "rent": "70800",
+          "fee": "4300"
+        }
+      },
+      "transport": "西武新宿線久米川駅バス11分青葉町二丁目徒歩5分",
+      "built": "1999/02/25",
+      "floors": "地上５階建",
+      "total_units": "60",
+      "term": "定期借家契約ではありません",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/4380150001.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/438015000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/438015000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/438015000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/438015000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/T2041-L-2LDK.gif"
       ]
     },
     {
@@ -472,6 +541,36 @@
       ]
     },
     {
+      "name": "愛宕第一",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/5480030002.jpg",
+      "location": "多摩市",
+      "room_details": {
+        "２ＤＫ": {
+          "area": "40.2",
+          "rent": "46500",
+          "fee": "3100"
+        }
+      },
+      "transport": "多摩都市モノレール多摩都市モノレール松が谷駅バス4分愛宕東徒歩1～2分 京王相模原線京王多摩センター駅バス12分愛宕東徒歩1～2分 小田急多摩線小田急多摩センター駅バス12分愛宕東徒歩1～2分 多摩都市モノレール多摩都市モノレール多摩センター駅バス12分愛宕東徒歩1～2分 京王京王線聖蹟桜ヶ丘駅バス14分愛宕東徒歩1～2分",
+      "built": "1972/06/01",
+      "floors": "地上１２階建",
+      "total_units": "121",
+      "term": "5年間",
+      "notes": "※給湯は２ヶ所です。 ※敷地内に店舗等があります。 土砂災害防止法に基づき、敷地の一部が土砂災害警戒区域に指定されています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/5480030002.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/548003000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/548003000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/548003000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/548003000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/A0931-V-2DK.gif"
+      ]
+    },
+    {
       "name": "落合",
       "total": 2,
       "rooms": {
@@ -505,6 +604,46 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/548007000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/A1112-NS-3DK.gif"
+      ]
+    },
+    {
+      "name": "平尾",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/5580010000.jpg",
+      "location": "稲城市",
+      "room_details": {
+        "１ＤＫ": {
+          "area": "34.56",
+          "rent": "48800",
+          "fee": "1900"
+        },
+        "３Ｋ": {
+          "area": "39.9",
+          "rent": "51200",
+          "fee": "1900"
+        },
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "45700",
+          "fee": "1900"
+        }
+      },
+      "transport": "小田急多摩線栗平駅徒歩8～17分 京王相模原線若葉台駅バス13分平尾団地徒歩1～11分 小田急小田原線新百合ヶ丘駅バス16分平尾団地徒歩1～11分 京王相模原線稲城駅バス20分平尾団地徒歩1～11分",
+      "built": "1970/06/10",
+      "floors": "地上５階建",
+      "total_units": "1650",
+      "term": "5年間",
+      "notes": "※給湯はリフレッシュ住戸のみ３ヵ所です。（他は２ヶ所です。） ※敷地内に保育園、幼稚園、交番、医療施設、稲城市役所出張所、郵便局、金融機関、店舗等があります。 ※コインパーキングがあります。　※カーシェアリングを設置しています。 土砂災害防止法に基づき、敷地の一部が土砂災害警戒区域に指定されています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/5580010000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/558001000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/558001000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/558001000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/558001000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/L0881-BD-2DK_diy.gif"
       ]
     }
   ]
