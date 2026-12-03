@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T14:17:47+09:00",
+  "updated_at": "2026-12-03T14:23:40+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
-      "total": 8,
+      "total": 32,
       "rooms": {
-        "１ＬＤＫ": 1,
-        "２ＬＤＫ": 1,
-        "３ＬＤＫ": 6
+        "１ＬＤＫ": 4,
+        "２ＬＤＫ": 4,
+        "３ＬＤＫ": 24
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280951/128095001.jpg",
       "location": "世田谷区",
@@ -55,9 +55,9 @@
     },
     {
       "name": "松が谷",
-      "total": 1,
+      "total": 4,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180060/3180060000.jpg",
       "location": "八王子市",
@@ -90,9 +90,9 @@
     },
     {
       "name": "松が谷第二",
-      "total": 1,
+      "total": 4,
       "rooms": {
-        "３ＤＫ": 1
+        "３ＤＫ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/3180130002.jpg",
       "location": "八王子市",
@@ -120,9 +120,9 @@
     },
     {
       "name": "多摩川",
-      "total": 1,
+      "total": 4,
       "rooms": {
-        "２ＬＤＫ": 1
+        "２ＬＤＫ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/3880030107.jpg",
       "location": "調布市",
@@ -170,9 +170,9 @@
     },
     {
       "name": "高ケ坂",
-      "total": 1,
+      "total": 4,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980030/3980030000.jpg",
       "location": "町田市",
@@ -210,10 +210,10 @@
     },
     {
       "name": "境川",
-      "total": 4,
+      "total": 16,
       "rooms": {
-        "２Ｋ": 2,
-        "２ＤＫ": 2
+        "２Ｋ": 8,
+        "２ＤＫ": 8
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/3980140001.jpg",
       "location": "町田市",
@@ -256,11 +256,11 @@
     },
     {
       "name": "町田木曽",
-      "total": 14,
+      "total": 42,
       "rooms": {
-        "３Ｋ": 7,
-        "２Ｋ": 4,
-        "２ＤＫ": 3
+        "３Ｋ": 21,
+        "２Ｋ": 12,
+        "２ＤＫ": 9
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
       "location": "町田市",
@@ -308,9 +308,9 @@
     },
     {
       "name": "トミンハイム恩多町",
-      "total": 1,
+      "total": 3,
       "rooms": {
-        "２ＬＤＫ": 1
+        "２ＬＤＫ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4380150/4380150001.jpg",
       "location": "東村山市",
@@ -337,9 +337,9 @@
     },
     {
       "name": "大和芝中",
-      "total": 2,
+      "total": 6,
       "rooms": {
-        "２ＤＫ": 2
+        "２ＤＫ": 6
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080040/5080040000.jpg",
       "location": "東大和市",
@@ -382,9 +382,9 @@
     },
     {
       "name": "大和上北台",
-      "total": 2,
+      "total": 6,
       "rooms": {
-        "２ＤＫ": 2
+        "２ＤＫ": 6
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080060/5080060000.jpg",
       "location": "東大和市",
@@ -422,9 +422,9 @@
     },
     {
       "name": "久留米西",
-      "total": 1,
+      "total": 3,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
       "location": "東久留米市",
@@ -467,9 +467,9 @@
     },
     {
       "name": "愛宕第一",
-      "total": 1,
+      "total": 3,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480030/5480030002.jpg",
       "location": "多摩市",
@@ -497,10 +497,10 @@
     },
     {
       "name": "落合",
-      "total": 2,
+      "total": 6,
       "rooms": {
-        "２ＤＫ": 1,
-        "３ＤＫ": 1
+        "２ＤＫ": 3,
+        "３ＤＫ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/5480070001.jpg",
       "location": "多摩市",
@@ -533,9 +533,9 @@
     },
     {
       "name": "平尾",
-      "total": 1,
+      "total": 3,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 3
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5580010/5580010000.jpg",
       "location": "稲城市",
