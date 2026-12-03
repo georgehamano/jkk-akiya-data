@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-03T15:57:42+09:00",
+  "updated_at": "2026-12-03T16:03:35+09:00",
   "properties": [
+    {
+      "name": "南砂",
+      "total": 3,
+      "rooms": {
+        "２ＤＫ": 3
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
+      "location": "江東区",
+      "room_details": {
+        "２ＤＫ": {
+          "area": "42.06～48.37",
+          "rent": "74900～81600",
+          "fee": "2650"
+        },
+        "１ＬＤＫ": {
+          "area": "42.06",
+          "rent": "93700",
+          "fee": "2650"
+        }
+      },
+      "transport": "東京メトロ東西線東陽町駅徒歩4～10分",
+      "built": "1975/03/10 他",
+      "floors": "地上１４階建",
+      "total_units": "2778",
+      "term": "10年間",
+      "notes": "※給湯は浴室のみです。(リニューアル住戸のみ給湯は3ヶ所です。) ※キッチンには小型湯沸器を設置可能ですが、設置する場合はお客様の負担となります。 ※敷地内に保育園、幼稚園、児童館、高齢者在宅サービスセンター、医療施設、金融機関、店舗等があります。 ※コインパーキングがあります。※持ち込みができる家具等の大きさに制限があります。※敷地内が江東区の広 域避難場所に指定されています。※CATVがご利用いただけません。※共用部に防犯カメラが設置されております",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/A1071-V3-2DK.gif"
+      ]
+    },
     {
       "name": "カーメスト用賀馬事公苑",
       "total": 8,
@@ -51,6 +86,36 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
+      ]
+    },
+    {
+      "name": "トミンハイム南篠崎町五丁目",
+      "total": 1,
+      "rooms": {
+        "１ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/2380240000.jpg",
+      "location": "江戸川区",
+      "room_details": {
+        "１ＬＤＫ": {
+          "area": "59.65",
+          "rent": "87900",
+          "fee": "6000"
+        }
+      },
+      "transport": "都営地下鉄新宿線瑞江駅徒歩20分 都営地下鉄新宿線瑞江駅バス10分王子マテリア裏門徒歩1分",
+      "built": "1994/07/26",
+      "floors": "地上１１階建",
+      "total_units": "104",
+      "term": "定期借家契約ではありません",
+      "notes": "※近隣に工場があり、騒音・臭気が予想されます。 ※当住宅のフロントスタッフはトミンハイム南篠崎五丁目第２の管理も行っております。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/2380240000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/A5031-AL-1LDK.gif"
       ]
     },
     {
