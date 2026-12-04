@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:22:51+09:00",
+  "updated_at": "2026-12-04T12:27:42+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -181,6 +181,46 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/318013000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/318013000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/A1261-NN-3DK.gif"
+      ]
+    },
+    {
+      "name": "トミンハイム鑓水",
+      "total": 1,
+      "rooms": {
+        "２ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/3180450000.jpg",
+      "location": "八王子市",
+      "room_details": {
+        "２ＬＤＫ": {
+          "area": "67.85",
+          "rent": "86900",
+          "fee": "6800"
+        },
+        "３ＬＤＫ": {
+          "area": "76.75",
+          "rent": "98000",
+          "fee": "6800"
+        },
+        "２ＤＫ": {
+          "area": "56.69",
+          "rent": "75500",
+          "fee": "6800"
+        }
+      },
+      "transport": "京王相模原線南大沢駅徒歩17～20分 京王相模原線南大沢駅バス7分三徳プラザ前徒歩2～5分 京王相模原線南大沢駅バス9分児童公園徒歩2～4分",
+      "built": "1998/02/27",
+      "floors": "１０階建",
+      "total_units": "300",
+      "term": "定期借家契約ではありません",
+      "notes": "※横田基地を使用する航空機による騒音が予想されます。 ※テレビ受信について別途ケーブルテレビ会社との契約が必要です。（有料） ※３号棟にエレベーターはありません。　※コインパーキングがあります。 ※カーシェアリングを設置しています。　※駐車場シェアリング（予約制駐車場）区画があります。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/3180450000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/T0312-V2-2DK_2.gif"
       ]
     },
     {
@@ -519,6 +559,42 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/528002000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/528002000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/A0862-B-2DK.gif"
+      ]
+    },
+    {
+      "name": "久留米下里",
+      "total": 2,
+      "rooms": {
+        "３Ｋ": 1,
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/5280030000.jpg",
+      "location": "東久留米市",
+      "room_details": {
+        "２ＤＫ": {
+          "area": "34.48",
+          "rent": "38800",
+          "fee": "1400"
+        },
+        "３Ｋ": {
+          "area": "40.8",
+          "rent": "50100",
+          "fee": "1400"
+        }
+      },
+      "transport": "西武池袋線清瀬駅バス13分下里団地徒歩1～4分 西武新宿線花小金井駅バス26分下里団地徒歩1～4分",
+      "built": "1973/03/18",
+      "floors": "地上５階建",
+      "total_units": "685",
+      "term": "5年間",
+      "notes": "※給湯はリフレッシュ住戸のみ３ヶ所です。（他は２ヶ所です）※敷地内に保育園、店舗等があります。 ※コインパーキングがあります。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/5280030000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/528003000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/528003000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/528003000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/528003000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280030/A1001-BN-2DK.gif"
       ]
     },
     {
