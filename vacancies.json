@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:42:47+09:00",
+  "updated_at": "2026-12-06T18:47:45+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -116,46 +116,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/318013000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/318013000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180130/A1261-NN-3DK.gif"
-      ]
-    },
-    {
-      "name": "トミンハイム鑓水",
-      "total": 1,
-      "rooms": {
-        "２ＬＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/3180450000.jpg",
-      "location": "八王子市",
-      "room_details": {
-        "２ＬＤＫ": {
-          "area": "67.85",
-          "rent": "86900",
-          "fee": "6800"
-        },
-        "３ＬＤＫ": {
-          "area": "76.75",
-          "rent": "98000",
-          "fee": "6800"
-        },
-        "２ＤＫ": {
-          "area": "56.69",
-          "rent": "75500",
-          "fee": "6800"
-        }
-      },
-      "transport": "京王相模原線南大沢駅徒歩17～20分 京王相模原線南大沢駅バス7分三徳プラザ前徒歩2～5分 京王相模原線南大沢駅バス9分児童公園徒歩2～4分",
-      "built": "1998/02/27",
-      "floors": "１０階建",
-      "total_units": "300",
-      "term": "定期借家契約ではありません",
-      "notes": "※横田基地を使用する航空機による騒音が予想されます。 ※テレビ受信について別途ケーブルテレビ会社との契約が必要です。（有料） ※３号棟にエレベーターはありません。　※コインパーキングがあります。 ※カーシェアリングを設置しています。　※駐車場シェアリング（予約制駐車場）区画があります。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/3180450000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/318045000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180450/T0312-V2-2DK_2.gif"
       ]
     },
     {
