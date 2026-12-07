@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:52:47+09:00",
+  "updated_at": "2026-12-07T16:58:05+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -51,6 +51,36 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
+      ]
+    },
+    {
+      "name": "トミンハイム南篠崎町五丁目",
+      "total": 1,
+      "rooms": {
+        "１ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/2380240000.jpg",
+      "location": "江戸川区",
+      "room_details": {
+        "１ＬＤＫ": {
+          "area": "59.65",
+          "rent": "87900",
+          "fee": "6000"
+        }
+      },
+      "transport": "都営地下鉄新宿線瑞江駅徒歩20分 都営地下鉄新宿線瑞江駅バス10分王子マテリア裏門徒歩1分",
+      "built": "1994/07/26",
+      "floors": "地上１１階建",
+      "total_units": "104",
+      "term": "定期借家契約ではありません",
+      "notes": "※近隣に工場があり、騒音・臭気が予想されます。 ※当住宅のフロントスタッフはトミンハイム南篠崎五丁目第２の管理も行っております。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/2380240000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/238024000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380240/A5031-AL-1LDK.gif"
       ]
     },
     {
