@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:52:46+09:00",
+  "updated_at": "2026-12-09T14:57:45+09:00",
   "properties": [
     {
       "name": "コーシャハイム多摩川",
@@ -426,8 +426,9 @@
     },
     {
       "name": "落合",
-      "total": 2,
+      "total": 3,
       "rooms": {
+        "２ＤＫ": 1,
         "３ＤＫ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5480070/5480070001.jpg",
