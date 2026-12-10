@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:22:58+09:00",
+  "updated_at": "2026-12-10T10:27:42+09:00",
   "properties": [
     {
       "name": "コーシャハイム多摩川",
@@ -43,81 +43,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1180480/118048000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1180480/118048000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1180480/L1853-V1-2DK.gif"
-      ]
-    },
-    {
-      "name": "烏山北",
-      "total": 1,
-      "rooms": {
-        "３Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
-      "location": "世田谷区",
-      "room_details": {
-        "２Ｋ": {
-          "area": "32.85",
-          "rent": "51300",
-          "fee": "2700"
-        },
-        "３Ｋ": {
-          "area": "39.96",
-          "rent": "62300",
-          "fee": "2700"
-        }
-      },
-      "transport": "京王京王線千歳烏山駅徒歩13～20分 京王井の頭線富士見ヶ丘駅徒歩14～18分 京王井の頭線久我山駅徒歩14～22分",
-      "built": "1966/02/05 他",
-      "floors": "地上５階建",
-      "total_units": "365",
-      "term": "2031/11/30",
-      "notes": "※高速道路に面した住戸は日照の影響と騒音が予想されます。 ※保育園・店舗等があります。 ※給湯はリフレッシュ住戸（１２、１３、１４号棟の一部）のみ３ヶ所です。（他は２ヶ所です）",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/L0791-C-2K.gif"
-      ]
-    },
-    {
-      "name": "カーメスト桜新町",
-      "total": 2,
-      "rooms": {
-        "１ＤＫ": 2
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/1280940001.jpg",
-      "location": "世田谷区",
-      "room_details": {
-        "１ＤＫ": {
-          "area": "36.3",
-          "rent": "136200～139100",
-          "fee": "7200"
-        },
-        "２ＤＫ": {
-          "area": "47.41",
-          "rent": "183300",
-          "fee": "7200"
-        },
-        "２Ｋ": {
-          "area": "41.13",
-          "rent": "158000",
-          "fee": "7200"
-        }
-      },
-      "transport": "東急田園都市線桜新町駅徒歩11～13分 東急世田谷線上町駅徒歩13～14分",
-      "built": "2024/04/30",
-      "floors": "地上５階建",
-      "total_units": "134",
-      "term": "25年間",
-      "notes": "住宅敷地、階段、廊下、バルコニー等の共用部と専用部（各住戸内）を全面禁煙としています。 当住宅ではソニーネットワークコミュニケーションズコネクト（株）が提供するインターネット設備 （Wi-Fi機能付）が導入されています。入居された日からインターネットがご利用いただけます。 風除室、メールコーナー、マルチサロン和み（1号棟のみ）、エレベータ内に防犯カメラを設置しています。 電気自動車区画は当社の指定する事業者と充電設備の利用契約を締結していただきます。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/1280940001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/128094000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/128094000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/128094000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/128094000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280940/L8821-A1-1DK.gif"
       ]
     },
     {
