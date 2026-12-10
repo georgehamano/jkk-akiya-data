@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:47:54+09:00",
+  "updated_at": "2026-12-10T09:52:50+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -165,11 +165,10 @@
     },
     {
       "name": "町田木曽",
-      "total": 7,
+      "total": 6,
       "rooms": {
         "２ＤＫ": 2,
-        "３Ｋ": 4,
-        "２Ｋ": 1
+        "３Ｋ": 4
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
       "location": "町田市",
