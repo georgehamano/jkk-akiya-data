@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:57:50+09:00",
+  "updated_at": "2026-12-12T13:03:07+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -131,17 +131,17 @@
     },
     {
       "name": "高ケ坂",
-      "total": 3,
+      "total": 2,
       "rooms": {
         "３Ｋ": 1,
-        "２Ｋ": 2
+        "２Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980030/3980030000.jpg",
       "location": "町田市",
       "room_details": {
         "２Ｋ": {
           "area": "27.44",
-          "rent": "30700",
+          "rent": "31600",
           "fee": "1400"
         },
         "３Ｋ": {
