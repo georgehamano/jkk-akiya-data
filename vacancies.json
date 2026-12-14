@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:03:46+09:00",
+  "updated_at": "2026-12-14T10:07:53+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -51,35 +51,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム前野町",
-      "total": 1,
-      "rooms": {
-        "２ＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/1980330001.jpg",
-      "location": "板橋区",
-      "room_details": {
-        "２ＤＫ": {
-          "area": "50.01",
-          "rent": "107700",
-          "fee": "4300"
-        }
-      },
-      "transport": "都営地下鉄三田線本蓮沼駅徒歩10分 都営地下鉄三田線板橋本町駅徒歩11分 東武東上線ときわ台駅徒歩17分",
-      "built": "2004/12/09",
-      "floors": "地上７階建",
-      "total_units": "121",
-      "term": "25年間",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/1980330001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/198033000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/198033000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/198033000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/198033000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980330/L8162-V1-2DK.gif"
       ]
     },
     {
