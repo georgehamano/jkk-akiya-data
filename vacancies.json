@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:27:53+09:00",
+  "updated_at": "2026-12-14T13:33:02+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -95,10 +95,9 @@
     },
     {
       "name": "江の島道東",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "２Ｋ": 1,
-        "２ＤＫＳ": 1
+        "２Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3280020/3280020000.jpg",
       "location": "立川市",
