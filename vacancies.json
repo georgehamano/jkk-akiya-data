@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:42:59+09:00",
+  "updated_at": "2026-12-16T08:47:57+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -381,9 +381,9 @@
     },
     {
       "name": "久留米西",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "２ＤＫ": 2
+        "２ＤＫ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
       "location": "東久留米市",
@@ -400,7 +400,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "32600～34300",
+          "rent": "32600",
           "fee": "2000"
         },
         "３Ｋ": {
