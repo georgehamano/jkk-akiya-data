@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:37:44+09:00",
+  "updated_at": "2026-12-16T15:42:51+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -250,9 +250,9 @@
     },
     {
       "name": "境川",
-      "total": 2,
+      "total": 1,
       "rooms": {
-        "２ＤＫ": 2
+        "２ＤＫ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/3980140001.jpg",
       "location": "町田市",
@@ -274,7 +274,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "40800～42700",
+          "rent": "40800",
           "fee": "1800"
         }
       },
