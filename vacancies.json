@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:07:46+09:00",
+  "updated_at": "2026-12-16T12:12:52+09:00",
   "properties": [
     {
       "name": "烏山北",
@@ -195,9 +195,9 @@
     },
     {
       "name": "霞台",
-      "total": 1,
+      "total": 2,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/3580010000.jpg",
       "location": "青梅市",
@@ -209,7 +209,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "34100",
+          "rent": "34100～34500",
           "fee": "1800"
         },
         "２ＤＫＳ": {
@@ -326,9 +326,9 @@
     },
     {
       "name": "大和芝中",
-      "total": 3,
+      "total": 2,
       "rooms": {
-        "２ＤＫ": 2,
+        "２ＤＫ": 1,
         "３Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5080040/5080040000.jpg",
@@ -346,7 +346,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "37600",
+          "rent": "39100",
           "fee": "2100"
         },
         "３Ｋ": {
