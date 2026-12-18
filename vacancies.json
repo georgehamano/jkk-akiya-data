@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:50:26+09:00",
+  "updated_at": "2026-12-18T14:53:12+09:00",
   "properties": [
-    {
-      "name": "南砂",
-      "total": 1,
-      "rooms": {
-        "２ＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
-      "location": "江東区",
-      "room_details": {
-        "２ＤＫ": {
-          "area": "42.06",
-          "rent": "83200",
-          "fee": "2650"
-        },
-        "１ＬＤＫ": {
-          "area": "42.06",
-          "rent": "93700",
-          "fee": "2650"
-        }
-      },
-      "transport": "東京メトロ東西線東陽町駅徒歩4～10分",
-      "built": "1975/03/10 他",
-      "floors": "地上１４階建",
-      "total_units": "2778",
-      "term": "10年間",
-      "notes": "※給湯は浴室のみです。(リニューアル住戸のみ給湯は3ヶ所です。) ※キッチンには小型湯沸器を設置可能ですが、設置する場合はお客様の負担となります。 ※敷地内に保育園、幼稚園、児童館、高齢者在宅サービスセンター、医療施設、金融機関、店舗等があります。 ※コインパーキングがあります。※持ち込みができる家具等の大きさに制限があります。※敷地内が江東区の広 域避難場所に指定されています。※CATVがご利用いただけません。※共用部に防犯カメラが設置されております",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/0880080000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/088008000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0880080/A1071-V3-2DK.gif"
-      ]
-    },
     {
       "name": "カーメスト用賀馬事公苑",
       "total": 6,
@@ -86,91 +51,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
-      ]
-    },
-    {
-      "name": "カーメスト新高円寺",
-      "total": 1,
-      "rooms": {
-        "３ＬＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/1580270001.jpg",
-      "location": "杉並区",
-      "room_details": {
-        "１ＬＤＫ": {
-          "area": "39.52",
-          "rent": "121500",
-          "fee": "7800"
-        },
-        "１ＤＫ": {
-          "area": "35.61",
-          "rent": "109200",
-          "fee": "7800"
-        },
-        "２ＬＤＫ": {
-          "area": "49.99",
-          "rent": "154000",
-          "fee": "7800"
-        },
-        "２Ｋ": {
-          "area": "39.98",
-          "rent": "124500",
-          "fee": "7800"
-        },
-        "３ＬＤＫ": {
-          "area": "59.86",
-          "rent": "181300",
-          "fee": "7800"
-        }
-      },
-      "transport": "東京メトロ丸ノ内線新高円寺駅徒歩16～17分 京王井の頭線永福町駅徒歩22分 ＪＲ中央線高円寺駅バス13分松ノ木公園徒歩4～5分 ＪＲ総武線高円寺駅バス13分松ノ木公園徒歩4～5分",
-      "built": "2023/08/15",
-      "floors": "地上４階建",
-      "total_units": "206",
-      "term": "25年間",
-      "notes": "A号棟は住宅敷地、階段、廊下、バルコニー等の共用部を全面禁煙としています。 B・C号棟は住宅敷地、階段、廊下、バルコニー等の共用部と専用部（各住戸内）を全面禁煙としています。 当住宅ではソニーネットワークコミュニケーションズコネクト（株）が提供するインターネット設備 （Wi-Fi機能付）が導入されています。入居された日からインターネットがご利用になれます。 B201、B301、B401号室には専用のトランクルームを設置しています。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/1580270001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/158027000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/158027000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/158027000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/158027000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1580270/L8805-L1-2LDK_1.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム光が丘第一",
-      "total": 1,
-      "rooms": {
-        "３ＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/2080060001.jpg",
-      "location": "練馬区",
-      "room_details": {
-        "３ＤＫ": {
-          "area": "60.17",
-          "rent": "102100",
-          "fee": "3200"
-        },
-        "２ＬＤＫ": {
-          "area": "60.17",
-          "rent": "100100",
-          "fee": "3200"
-        }
-      },
-      "transport": "都営地下鉄大江戸線光が丘駅徒歩8～9分 東武東上線成増駅バス23分光が丘南通り徒歩2～5分 西武池袋線練馬高野台駅バス17分光が丘南通り徒歩3～5分 東京メトロ有楽町線地下鉄成増駅バス23分光が丘南通り徒歩2～5分 東京メトロ副都心線地下鉄成増駅バス23分光が丘南通り徒歩2～5分",
-      "built": "1984/03/01",
-      "floors": "地上１４階建",
-      "total_units": "445",
-      "term": "定期借家契約ではありません",
-      "notes": "※給湯は一部住戸のみ3ヶ所です。（他は2ヶ所です） ※熱給湯システム（東京熱供給株式会社に申込が必要です）採用につき別途使用料が必要です。 ※学童クラブ、教育相談所、保育園があります。敷地内に交番があります。 ※当住宅のフロントスタッフはコーシャハイム光が丘第二の管理も行っております。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/2080060001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/208006000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/208006000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/208006000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/208006000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2080060/A1482-H-3DK.gif"
       ]
     },
     {
