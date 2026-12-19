@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-19T11:14:00+09:00",
+  "updated_at": "2026-12-19T11:18:03+09:00",
   "properties": [
-    {
-      "name": "コーシャハイム大井町",
-      "total": 1,
-      "rooms": {
-        "２Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
-      "location": "品川区",
-      "room_details": {
-        "２Ｋ": {
-          "area": "43.7",
-          "rent": "118100",
-          "fee": "4000"
-        }
-      },
-      "transport": "東急大井町線下神明駅徒歩2分 東急大井町線大井町駅徒歩10分 ＪＲ京浜東北線大井町駅徒歩10分 東京臨海高速鉄道りんかい線大井町駅徒歩10分 ＪＲ横須賀線西大井駅徒歩14分",
-      "built": "2005/09/28",
-      "floors": "地上７階建",
-      "total_units": "79",
-      "term": "25年間",
-      "notes": "※当住宅の北側に学校があります。 ※北側に東急大井町線の高架があり、電車による騒音が予想されます。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/L8181-C2-2K.gif"
-      ]
-    },
     {
       "name": "烏山北",
       "total": 1,
