@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-19T11:08:01+09:00",
+  "updated_at": "2026-12-19T11:14:00+09:00",
   "properties": [
+    {
+      "name": "コーシャハイム大井町",
+      "total": 1,
+      "rooms": {
+        "２Ｋ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
+      "location": "品川区",
+      "room_details": {
+        "２Ｋ": {
+          "area": "43.7",
+          "rent": "118100",
+          "fee": "4000"
+        }
+      },
+      "transport": "東急大井町線下神明駅徒歩2分 東急大井町線大井町駅徒歩10分 ＪＲ京浜東北線大井町駅徒歩10分 東京臨海高速鉄道りんかい線大井町駅徒歩10分 ＪＲ横須賀線西大井駅徒歩14分",
+      "built": "2005/09/28",
+      "floors": "地上７階建",
+      "total_units": "79",
+      "term": "25年間",
+      "notes": "※当住宅の北側に学校があります。 ※北側に東急大井町線の高架があり、電車による騒音が予想されます。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/0980220001.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/098022000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/0980220/L8181-C2-2K.gif"
+      ]
+    },
+    {
+      "name": "烏山北",
+      "total": 1,
+      "rooms": {
+        "３Ｋ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
+      "location": "世田谷区",
+      "room_details": {
+        "２Ｋ": {
+          "area": "32.85",
+          "rent": "51300",
+          "fee": "2700"
+        },
+        "３Ｋ": {
+          "area": "39.96",
+          "rent": "76400",
+          "fee": "2700"
+        }
+      },
+      "transport": "京王京王線千歳烏山駅徒歩13～20分 京王井の頭線富士見ヶ丘駅徒歩14～18分 京王井の頭線久我山駅徒歩14～22分",
+      "built": "1966/02/05 他",
+      "floors": "地上５階建",
+      "total_units": "365",
+      "term": "2031/11/30",
+      "notes": "※高速道路に面した住戸は日照の影響と騒音が予想されます。 ※保育園・店舗等があります。 ※給湯はリフレッシュ住戸（１２、１３、１４号棟の一部）のみ３ヶ所です。（他は２ヶ所です）",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/1280230000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/128023000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280230/L0791-C-2K.gif"
+      ]
+    },
     {
       "name": "カーメスト用賀馬事公苑",
       "total": 6,
@@ -340,10 +405,55 @@
       ]
     },
     {
-      "name": "町田木曽",
-      "total": 4,
+      "name": "境川",
+      "total": 1,
       "rooms": {
-        "２ＤＫ": 3,
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/3980140001.jpg",
+      "location": "町田市",
+      "room_details": {
+        "２Ｋ": {
+          "area": "32.85",
+          "rent": "38500",
+          "fee": "1800"
+        },
+        "３Ｋ": {
+          "area": "39.96",
+          "rent": "46500",
+          "fee": "1800"
+        },
+        "２ＤＫＳ": {
+          "area": "51.74",
+          "rent": "60700",
+          "fee": "1800"
+        },
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "39900",
+          "fee": "1800"
+        }
+      },
+      "transport": "ＪＲ横浜線古淵駅徒歩8～15分 ＪＲ横浜線町田駅バス11分境川団地中央徒歩1～8分 小田急小田原線町田駅バス11分境川団地中央徒歩1～8分 ＪＲ横浜線淵野辺駅バス19分境川団地中央徒歩1～8分",
+      "built": "1968/06/22",
+      "floors": "地上５階建",
+      "total_units": "2239",
+      "term": "5年間",
+      "notes": "※航空機による騒音が予想されます(不定期)。※給湯はリフレッシュ住戸のみ３ヶ所です。（他は２ヶ所です） ※敷地内に保育園、幼稚園、店舗等があります。　※コインパーキングがあります。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/3980140001.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/398014000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/398014000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/398014000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/398014000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980140/Z0841-LZ2-2DKS.gif"
+      ]
+    },
+    {
+      "name": "町田木曽",
+      "total": 5,
+      "rooms": {
+        "２ＤＫ": 4,
         "３Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
@@ -361,7 +471,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "36100",
+          "rent": "35800～36100",
           "fee": "1700"
         },
         "２ＤＫＳ": {
