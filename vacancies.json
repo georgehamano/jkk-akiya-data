@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:33:11+09:00",
+  "updated_at": "2026-12-21T15:38:23+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -51,6 +51,111 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
+      ]
+    },
+    {
+      "name": "コーシャハイム上鷺宮",
+      "total": 1,
+      "rooms": {
+        "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/1480330000.jpg",
+      "location": "中野区",
+      "room_details": {
+        "２ＬＤＫ": {
+          "area": "60.97",
+          "rent": "139400",
+          "fee": "6000"
+        },
+        "２ＤＫ": {
+          "area": "47.56",
+          "rent": "128100",
+          "fee": "6000"
+        },
+        "１ＬＤＫ": {
+          "area": "44.65",
+          "rent": "106200",
+          "fee": "6000"
+        }
+      },
+      "transport": "西武池袋線富士見台駅徒歩3～5分",
+      "built": "2008/01/09",
+      "floors": "地上６階建",
+      "total_units": "181",
+      "term": "25年間",
+      "notes": "※当住宅のフロントスタッフはコーシャハイム富士見台の管理も行っています。 ※コミュニティサロンは地域開放型です。 ※コインパーキングがあります。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/1480330000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/148033000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/148033000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/148033000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/148033000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1480330/L8262-AL-1LDK.gif"
+      ]
+    },
+    {
+      "name": "西台",
+      "total": 1,
+      "rooms": {
+        "３ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/1980150005.jpg",
+      "location": "板橋区",
+      "room_details": {
+        "３ＤＫ": {
+          "area": "43.21",
+          "rent": "69100",
+          "fee": "3000"
+        }
+      },
+      "transport": "都営地下鉄三田線西台駅徒歩2分",
+      "built": "1972/12/05",
+      "floors": "地上１４階建",
+      "total_units": "399",
+      "term": "10年間",
+      "notes": "※給湯はリフレッシュ住戸のみ３ヶ所です。（他は２ヶ所です）",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/1980150005.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/198015000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1980150/A1011-H-3DK.gif"
+      ]
+    },
+    {
+      "name": "エミエルタワー竹の塚",
+      "total": 1,
+      "rooms": {
+        "２ＬＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/2180410001.jpg",
+      "location": "足立区",
+      "room_details": {
+        "３ＬＤＫ": {
+          "area": "71.31",
+          "rent": "151600",
+          "fee": "3500"
+        },
+        "２ＬＤＫ": {
+          "area": "56.54",
+          "rent": "121200",
+          "fee": "3500"
+        }
+      },
+      "transport": "東武伊勢崎線竹ノ塚駅徒歩3分",
+      "built": "2005/03/10",
+      "floors": "地下１階地上２７階建",
+      "total_units": "219",
+      "term": "定期借家契約ではありません",
+      "notes": "※当住宅東側には鉄道の高架線があり、騒音が予想されます。 ※網戸は15階以上の住戸には設置されていません。 ※共用部の管理は管理組合が委託した管理会社が行っています。 ※１階～４階には店舗・駐車場・足立区の施設等があります。　※自転車置場は有料です。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/2180410001.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/218041000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/218041000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/218041000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/218041000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2180410/A6023-L6B-2LDK.gif"
       ]
     },
     {
@@ -131,9 +236,9 @@
     },
     {
       "name": "霞台",
-      "total": 1,
+      "total": 2,
       "rooms": {
-        "２ＤＫ": 1
+        "２ＤＫ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3580010/3580010000.jpg",
       "location": "青梅市",
@@ -145,7 +250,7 @@
         },
         "２ＤＫ": {
           "area": "34.56",
-          "rent": "32000",
+          "rent": "34100",
           "fee": "1800"
         },
         "２ＤＫＳ": {
@@ -343,6 +448,41 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/398015000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/398015000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/A0852-B-2DK.gif"
+      ]
+    },
+    {
+      "name": "小金井貫井",
+      "total": 1,
+      "rooms": {
+        "２Ｋ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020002.jpg",
+      "location": "小金井市",
+      "room_details": {
+        "２Ｋ": {
+          "area": "27.44",
+          "rent": "35300",
+          "fee": "3500"
+        },
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "44900",
+          "fee": "3500"
+        }
+      },
+      "transport": "ＪＲ中央線武蔵小金井駅バス17分貫井南町二丁目徒歩4～7分",
+      "built": "1963/11/06",
+      "floors": "地上５階建",
+      "total_units": "350",
+      "term": "5年間",
+      "notes": "※給湯は2ヶ所です。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020002.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020003.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020005.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020006.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020007.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/A0732-C-2K.gif"
       ]
     },
     {
