@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:28:13+09:00",
+  "updated_at": "2026-12-22T12:33:20+09:00",
   "properties": [
     {
       "name": "トミンハイム西五反田四丁目",
@@ -240,9 +240,10 @@
     },
     {
       "name": "多摩川",
-      "total": 1,
+      "total": 3,
       "rooms": {
-        "２ＬＤＫ": 1
+        "２ＬＤＫ": 2,
+        "２Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/3880030107.jpg",
       "location": "調布市",
@@ -259,7 +260,7 @@
         },
         "２Ｋ": {
           "area": "32.85",
-          "rent": "45100",
+          "rent": "47000",
           "fee": "2500"
         },
         "３ＤＫ": {
@@ -331,11 +332,11 @@
     },
     {
       "name": "町田木曽",
-      "total": 6,
+      "total": 11,
       "rooms": {
-        "２Ｋ": 1,
-        "２ＤＫ": 4,
-        "３Ｋ": 1
+        "２Ｋ": 2,
+        "２ＤＫ": 7,
+        "３Ｋ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
       "location": "町田市",
@@ -346,8 +347,8 @@
           "fee": "1700"
         },
         "２Ｋ": {
-          "area": "32.85",
-          "rent": "33500",
+          "area": "32.31",
+          "rent": "33800",
           "fee": "1700"
         },
         "２ＤＫ": {
@@ -379,41 +380,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/398015000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/398015000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/A0852-B-2DK.gif"
-      ]
-    },
-    {
-      "name": "小金井貫井",
-      "total": 1,
-      "rooms": {
-        "２Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020002.jpg",
-      "location": "小金井市",
-      "room_details": {
-        "２Ｋ": {
-          "area": "27.44",
-          "rent": "35300",
-          "fee": "3500"
-        },
-        "２ＤＫ": {
-          "area": "34.56",
-          "rent": "44900",
-          "fee": "3500"
-        }
-      },
-      "transport": "ＪＲ中央線武蔵小金井駅バス17分貫井南町二丁目徒歩4～7分",
-      "built": "1963/11/06",
-      "floors": "地上５階建",
-      "total_units": "350",
-      "term": "5年間",
-      "notes": "※給湯は2ヶ所です。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020002.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020003.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020005.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020006.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/4080020007.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/4080020/A0732-C-2K.gif"
       ]
     },
     {
@@ -462,10 +428,45 @@
       ]
     },
     {
-      "name": "久留米西",
+      "name": "清瀬台田",
       "total": 1,
       "rooms": {
         "２ＤＫ": 1
+      },
+      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/5180020000.jpg",
+      "location": "清瀬市",
+      "room_details": {
+        "２ＤＫ": {
+          "area": "34.56",
+          "rent": "29900",
+          "fee": "1700"
+        },
+        "３Ｋ": {
+          "area": "38.48",
+          "rent": "33000",
+          "fee": "1700"
+        }
+      },
+      "transport": "西武池袋線清瀬駅バス15分台田団地中央徒歩1～6分",
+      "built": "1972/05/10",
+      "floors": "地上５階建",
+      "total_units": "961",
+      "term": "5年間",
+      "notes": "※給湯は２ヶ所です。 ※当住宅のフロントスタッフはコーシャハイム清瀬台田の管理も行っております。 土砂災害防止法に基づき、敷地の一部が土砂災害警戒区域に指定されています。",
+      "images": [
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/5180020000.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/518002000a.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/518002000b.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/518002000c.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/518002000d.jpg",
+        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5180020/A0941-BN-2DK.gif"
+      ]
+    },
+    {
+      "name": "久留米西",
+      "total": 2,
+      "rooms": {
+        "２ＤＫ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
       "location": "東久留米市",
