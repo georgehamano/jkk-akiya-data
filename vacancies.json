@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:47:54+09:00",
+  "updated_at": "2026-12-22T12:52:52+09:00",
   "properties": [
     {
       "name": "トミンハイム西五反田四丁目",
@@ -291,9 +291,9 @@
     },
     {
       "name": "高ケ坂",
-      "total": 3,
+      "total": 2,
       "rooms": {
-        "３Ｋ": 2,
+        "３Ｋ": 1,
         "２Ｋ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980030/3980030000.jpg",
@@ -306,7 +306,7 @@
         },
         "３Ｋ": {
           "area": "39.96",
-          "rent": "59000～59400",
+          "rent": "59400",
           "fee": "1400"
         },
         "２ＤＫ": {
@@ -332,10 +332,10 @@
     },
     {
       "name": "町田木曽",
-      "total": 11,
+      "total": 9,
       "rooms": {
-        "２Ｋ": 2,
-        "２ＤＫ": 7,
+        "２Ｋ": 1,
+        "２ＤＫ": 6,
         "３Ｋ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3980150/3980150000.jpg",
