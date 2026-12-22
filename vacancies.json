@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:33:16+09:00",
+  "updated_at": "2026-12-22T15:38:13+09:00",
   "properties": [
     {
       "name": "トミンハイム西五反田四丁目",
@@ -240,10 +240,9 @@
     },
     {
       "name": "多摩川",
-      "total": 3,
+      "total": 2,
       "rooms": {
-        "２ＬＤＫ": 2,
-        "２Ｋ": 1
+        "２ＬＤＫ": 2
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3880030/3880030107.jpg",
       "location": "調布市",
