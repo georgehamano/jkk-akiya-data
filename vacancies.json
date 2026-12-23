@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:47:57+09:00",
+  "updated_at": "2026-12-23T12:53:04+09:00",
   "properties": [
     {
       "name": "トミンハイム西五反田四丁目",
@@ -596,9 +596,9 @@
     },
     {
       "name": "久留米西",
-      "total": 3,
+      "total": 2,
       "rooms": {
-        "２ＤＫ": 2,
+        "２ＤＫ": 1,
         "２ＤＫＳ": 1
       },
       "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/5280020/5280020002.jpg",
