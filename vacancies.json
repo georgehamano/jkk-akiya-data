@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:27:56+09:00",
+  "updated_at": "2026-12-23T16:33:14+09:00",
   "properties": [
     {
       "name": "トミンハイム西五反田四丁目",
@@ -85,36 +85,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000b.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/128095000c.JPG",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1280950/L8852-AL2-1LDK.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム千早",
-      "total": 1,
-      "rooms": {
-        "２Ｋ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/1680120001.jpg",
-      "location": "豊島区",
-      "room_details": {
-        "２Ｋ": {
-          "area": "43.7",
-          "rent": "109100",
-          "fee": "6100"
-        }
-      },
-      "transport": "西武池袋線椎名町駅徒歩8分 東京メトロ有楽町線要町駅徒歩10分 東京メトロ副都心線要町駅徒歩10分",
-      "built": "2005/09/28",
-      "floors": "地上５階建",
-      "total_units": "50",
-      "term": "25年間",
-      "notes": "※当住宅の東側に学校があります。行事等に伴うスピーカー音等の発生が予想されます。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/1680120001.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/168012000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/168012000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/168012000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/168012000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/1680120/L8192-C2-2K.gif"
       ]
     },
     {
