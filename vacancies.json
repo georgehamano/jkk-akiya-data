@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:53:01+09:00",
+  "updated_at": "2026-12-25T11:57:49+09:00",
   "properties": [
     {
       "name": "カーメスト用賀馬事公苑",
@@ -89,41 +89,6 @@
       ]
     },
     {
-      "name": "コーシャハイム南葛西五丁目",
-      "total": 1,
-      "rooms": {
-        "３ＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/2380140000.jpg",
-      "location": "江戸川区",
-      "room_details": {
-        "３ＤＫ": {
-          "area": "60.47",
-          "rent": "90800",
-          "fee": "3100"
-        },
-        "２ＬＤＫ": {
-          "area": "60.93",
-          "rent": "89000",
-          "fee": "3100"
-        }
-      },
-      "transport": "ＪＲ京葉線葛西臨海公園駅徒歩15～19分 東京メトロ東西線葛西駅バス19分コーシャハイム南葛西徒歩1～4分",
-      "built": "1986/03/25",
-      "floors": "地上１４階建",
-      "total_units": "879",
-      "term": "定期借家契約ではありません",
-      "notes": "※首都高速湾岸線による騒音が予想されます。 ※教育相談室、保育園、店舗等があります。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/2380140000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/238014000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/238014000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/238014000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/238014000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/2380140/A1522-H-3DK_2_3_4.gif"
-      ]
-    },
-    {
       "name": "横川町",
       "total": 1,
       "rooms": {
@@ -156,41 +121,6 @@
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180120/318012000c.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180120/318012000d.jpg",
         "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180120/A1311-KN-2DK.gif"
-      ]
-    },
-    {
-      "name": "コーシャハイム南大沢五丁目",
-      "total": 1,
-      "rooms": {
-        "３ＬＤＫ": 1
-      },
-      "image_url": "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/3180270000.jpg",
-      "location": "八王子市",
-      "room_details": {
-        "２ＬＤＫ": {
-          "area": "62.02",
-          "rent": "74200",
-          "fee": "5800"
-        },
-        "３ＬＤＫ": {
-          "area": "71.85",
-          "rent": "84300",
-          "fee": "4100"
-        }
-      },
-      "transport": "京王相模原線南大沢駅徒歩18～21分 京王相模原線南大沢駅バス9分パークフィーネ前徒歩2～4分 京王相模原線南大沢駅バス9分児童公園徒歩4～6分",
-      "built": "1993/03/11",
-      "floors": "地上８階建",
-      "total_units": "151",
-      "term": "定期借家契約ではありません",
-      "notes": "※横田基地を使用する航空機による騒音が予想されます。 ※エレベータは１、６、１１号棟のみ設置されています。（１１号棟は１、３、５階のみ停止します） ※１１号棟１階部分に学童クラブがあります。 ※テレビ受信については別途ケーブルテレビ会社との契約が要です。（有料） ※カーシェアリングを設置しています。",
-      "images": [
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/3180270000.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/318027000a.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/318027000b.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/318027000c.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/318027000d.jpg",
-        "https://jhomes.to-kousya.or.jp/mz_copyright/mobile/3180270/A1732-HL4-3LDK_4-8.gif"
       ]
     },
     {
